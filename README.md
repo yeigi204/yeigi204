@@ -22,5 +22,5 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
 <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webflow/webflow-original.svg" alt="Webflow" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/homeassistant/homeassistant-original.svg" alt="Home Assistant" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/home-assistant/brands/master/core_integrations/_homeassistant/icon.png" alt="Home Assistant" width="40" height="40"/>
 </p>
